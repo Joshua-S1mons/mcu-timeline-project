@@ -1,1 +1,11 @@
 @import 'tailwindcss';
+
+@theme {
+  --color-gold: #d4a64a;
+  --color-night: #0b0e14;
+}
+
+body {
+  background-color: var(--color-night);
+  color: white;
+}

@@ -1,0 +1,1351 @@
+{
+  "generated": "2026-12-07",
+  "notes": [
+    "Order follows Marvel's official timeline where it gives a year.",
+    "estimated=true means the year is a best guess.",
+    "Titles in the same slot happen at about the same time.",
+    "Each show counts once, however many seasons it has."
+  ],
+  "universes": [
+    {
+      "id": "earth-616",
+      "name": "Earth-616: The Sacred Timeline",
+      "description": "The main MCU story.",
+      "timeline": [
+        {
+          "order": 1,
+          "when": "1260 BC – 1990s",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "eyes-of-wakanda",
+              "title": "Eyes of Wakanda",
+              "type": "series",
+              "released": "2025",
+              "upcoming": false,
+              "show": "Eyes of Wakanda",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "when": "1942 – 1945",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "captain-america-the-first-avenger",
+              "title": "Captain America: The First Avenger",
+              "type": "movie",
+              "released": "2011",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "when": "1946 – 1947",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "agent-carter-one-shot",
+              "title": "Agent Carter (One-Shot)",
+              "type": "one-shot",
+              "released": "2013",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            },
+            {
+              "id": "agent-carter-seasons-1-2",
+              "title": "Agent Carter (Seasons 1–2)",
+              "type": "series",
+              "released": "2015–2016",
+              "upcoming": false,
+              "show": "Agent Carter",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 4,
+          "when": "1995",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "captain-marvel",
+              "title": "Captain Marvel",
+              "type": "movie",
+              "released": "2019",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 5,
+          "when": "2010",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "iron-man",
+              "title": "Iron Man",
+              "type": "movie",
+              "released": "2008",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 6,
+          "when": "2011",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "iron-man-2",
+              "title": "Iron Man 2",
+              "type": "movie",
+              "released": "2010",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            },
+            {
+              "id": "the-incredible-hulk",
+              "title": "The Incredible Hulk",
+              "type": "movie",
+              "released": "2008",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            },
+            {
+              "id": "thor",
+              "title": "Thor",
+              "type": "movie",
+              "released": "2011",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 7,
+          "when": "2011",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "the-consultant",
+              "title": "The Consultant",
+              "type": "one-shot",
+              "released": "2011",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            },
+            {
+              "id": "a-funny-thing-happened-on-the-way-to-thor-s-hammer",
+              "title": "A Funny Thing Happened on the Way to Thor's Hammer",
+              "type": "one-shot",
+              "released": "2011",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 8,
+          "when": "2012",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "the-avengers",
+              "title": "The Avengers",
+              "type": "movie",
+              "released": "2012",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 9,
+          "when": "2012",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "item-47",
+              "title": "Item 47",
+              "type": "one-shot",
+              "released": "2012",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 10,
+          "when": "2013",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "iron-man-3",
+              "title": "Iron Man 3",
+              "type": "movie",
+              "released": "2013",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            },
+            {
+              "id": "thor-the-dark-world",
+              "title": "Thor: The Dark World",
+              "type": "movie",
+              "released": "2013",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 11,
+          "when": "2013 – 2014",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "all-hail-the-king",
+              "title": "All Hail the King",
+              "type": "one-shot",
+              "released": "2014",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            },
+            {
+              "id": "agents-of-s-h-i-e-l-d-season-1",
+              "title": "Agents of S.H.I.E.L.D. (Season 1)",
+              "type": "series",
+              "released": "2013–2014",
+              "upcoming": false,
+              "show": "Agents of S.H.I.E.L.D.",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 12,
+          "when": "2014",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "captain-america-the-winter-soldier",
+              "title": "Captain America: The Winter Soldier",
+              "type": "movie",
+              "released": "2014",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            },
+            {
+              "id": "guardians-of-the-galaxy",
+              "title": "Guardians of the Galaxy",
+              "type": "movie",
+              "released": "2014",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 13,
+          "when": "2014",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "guardians-of-the-galaxy-vol-2",
+              "title": "Guardians of the Galaxy Vol. 2",
+              "type": "movie",
+              "released": "2017",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            },
+            {
+              "id": "i-am-groot",
+              "title": "I Am Groot",
+              "type": "series",
+              "released": "2022",
+              "upcoming": false,
+              "show": "I Am Groot",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 14,
+          "when": "2014 – 2015",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "agents-of-s-h-i-e-l-d-season-2",
+              "title": "Agents of S.H.I.E.L.D. (Season 2)",
+              "type": "series",
+              "released": "2014–2015",
+              "upcoming": false,
+              "show": "Agents of S.H.I.E.L.D.",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 15,
+          "when": "2015",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "avengers-age-of-ultron",
+              "title": "Avengers: Age of Ultron",
+              "type": "movie",
+              "released": "2015",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 16,
+          "when": "2015",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "ant-man",
+              "title": "Ant-Man",
+              "type": "movie",
+              "released": "2015",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 17,
+          "when": "2015",
+          "estimated": true,
+          "titles": [
+            {
+              "id": "daredevil-season-1",
+              "title": "Daredevil (Season 1)",
+              "type": "series",
+              "released": "2015",
+              "upcoming": false,
+              "show": "Daredevil",
+              "universe": "earth-616"
+            },
+            {
+              "id": "jessica-jones-season-1",
+              "title": "Jessica Jones (Season 1)",
+              "type": "series",
+              "released": "2015",
+              "upcoming": false,
+              "show": "Jessica Jones",
+              "universe": "earth-616"
+            },
+            {
+              "id": "agents-of-s-h-i-e-l-d-season-3",
+              "title": "Agents of S.H.I.E.L.D. (Season 3)",
+              "type": "series",
+              "released": "2015–2016",
+              "upcoming": false,
+              "show": "Agents of S.H.I.E.L.D.",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 18,
+          "when": "2016",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "captain-america-civil-war",
+              "title": "Captain America: Civil War",
+              "type": "movie",
+              "released": "2016",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            },
+            {
+              "id": "black-widow",
+              "title": "Black Widow",
+              "type": "movie",
+              "released": "2021",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            },
+            {
+              "id": "black-panther",
+              "title": "Black Panther",
+              "type": "movie",
+              "released": "2018",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 19,
+          "when": "2016 – 2017",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "spider-man-homecoming",
+              "title": "Spider-Man: Homecoming",
+              "type": "movie",
+              "released": "2017",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            },
+            {
+              "id": "doctor-strange",
+              "title": "Doctor Strange",
+              "type": "movie",
+              "released": "2016",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 20,
+          "when": "2016 – 2017",
+          "estimated": true,
+          "titles": [
+            {
+              "id": "daredevil-season-2",
+              "title": "Daredevil (Season 2)",
+              "type": "series",
+              "released": "2016",
+              "upcoming": false,
+              "show": "Daredevil",
+              "universe": "earth-616"
+            },
+            {
+              "id": "luke-cage-season-1",
+              "title": "Luke Cage (Season 1)",
+              "type": "series",
+              "released": "2016",
+              "upcoming": false,
+              "show": "Luke Cage",
+              "universe": "earth-616"
+            },
+            {
+              "id": "agents-of-s-h-i-e-l-d-season-4",
+              "title": "Agents of S.H.I.E.L.D. (Season 4)",
+              "type": "series",
+              "released": "2016–2017",
+              "upcoming": false,
+              "show": "Agents of S.H.I.E.L.D.",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 21,
+          "when": "2016 – 2017",
+          "estimated": true,
+          "titles": [
+            {
+              "id": "iron-fist-season-1",
+              "title": "Iron Fist (Season 1)",
+              "type": "series",
+              "released": "2017",
+              "upcoming": false,
+              "show": "Iron Fist",
+              "universe": "earth-616"
+            },
+            {
+              "id": "the-defenders",
+              "title": "The Defenders",
+              "type": "series",
+              "released": "2017",
+              "upcoming": false,
+              "show": "The Defenders",
+              "universe": "earth-616"
+            },
+            {
+              "id": "the-punisher-season-1",
+              "title": "The Punisher (Season 1)",
+              "type": "series",
+              "released": "2017",
+              "upcoming": false,
+              "show": "The Punisher",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 22,
+          "when": "2017 – 2018",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "thor-ragnarok",
+              "title": "Thor: Ragnarok",
+              "type": "movie",
+              "released": "2017",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            },
+            {
+              "id": "ant-man-and-the-wasp",
+              "title": "Ant-Man and the Wasp",
+              "type": "movie",
+              "released": "2018",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 23,
+          "when": "2017",
+          "estimated": true,
+          "titles": [
+            {
+              "id": "jessica-jones-season-2",
+              "title": "Jessica Jones (Season 2)",
+              "type": "series",
+              "released": "2018",
+              "upcoming": false,
+              "show": "Jessica Jones",
+              "universe": "earth-616"
+            },
+            {
+              "id": "luke-cage-season-2",
+              "title": "Luke Cage (Season 2)",
+              "type": "series",
+              "released": "2018",
+              "upcoming": false,
+              "show": "Luke Cage",
+              "universe": "earth-616"
+            },
+            {
+              "id": "iron-fist-season-2",
+              "title": "Iron Fist (Season 2)",
+              "type": "series",
+              "released": "2018",
+              "upcoming": false,
+              "show": "Iron Fist",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 24,
+          "when": "2017",
+          "estimated": true,
+          "titles": [
+            {
+              "id": "inhumans",
+              "title": "Inhumans",
+              "type": "series",
+              "released": "2017",
+              "upcoming": false,
+              "show": "Inhumans",
+              "universe": "earth-616"
+            },
+            {
+              "id": "runaways-season-1",
+              "title": "Runaways (Season 1)",
+              "type": "series",
+              "released": "2017",
+              "upcoming": false,
+              "show": "Runaways",
+              "universe": "earth-616"
+            },
+            {
+              "id": "cloak-dagger-season-1",
+              "title": "Cloak & Dagger (Season 1)",
+              "type": "series",
+              "released": "2018",
+              "upcoming": false,
+              "show": "Cloak & Dagger",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 25,
+          "when": "2017 – 2018",
+          "estimated": true,
+          "titles": [
+            {
+              "id": "daredevil-season-3",
+              "title": "Daredevil (Season 3)",
+              "type": "series",
+              "released": "2018",
+              "upcoming": false,
+              "show": "Daredevil",
+              "universe": "earth-616"
+            },
+            {
+              "id": "the-punisher-season-2",
+              "title": "The Punisher (Season 2)",
+              "type": "series",
+              "released": "2019",
+              "upcoming": false,
+              "show": "The Punisher",
+              "universe": "earth-616"
+            },
+            {
+              "id": "jessica-jones-season-3",
+              "title": "Jessica Jones (Season 3)",
+              "type": "series",
+              "released": "2019",
+              "upcoming": false,
+              "show": "Jessica Jones",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 26,
+          "when": "2018",
+          "estimated": true,
+          "titles": [
+            {
+              "id": "runaways-season-2",
+              "title": "Runaways (Season 2)",
+              "type": "series",
+              "released": "2018",
+              "upcoming": false,
+              "show": "Runaways",
+              "universe": "earth-616"
+            },
+            {
+              "id": "cloak-dagger-season-2",
+              "title": "Cloak & Dagger (Season 2)",
+              "type": "series",
+              "released": "2019",
+              "upcoming": false,
+              "show": "Cloak & Dagger",
+              "universe": "earth-616"
+            },
+            {
+              "id": "agents-of-s-h-i-e-l-d-season-5",
+              "title": "Agents of S.H.I.E.L.D. (Season 5)",
+              "type": "series",
+              "released": "2017–2018",
+              "upcoming": false,
+              "show": "Agents of S.H.I.E.L.D.",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 27,
+          "when": "2018",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "avengers-infinity-war",
+              "title": "Avengers: Infinity War",
+              "type": "movie",
+              "released": "2018",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 28,
+          "when": "2019",
+          "estimated": true,
+          "titles": [
+            {
+              "id": "agents-of-s-h-i-e-l-d-seasons-6-7",
+              "title": "Agents of S.H.I.E.L.D. (Seasons 6–7)",
+              "type": "series",
+              "released": "2019–2020",
+              "upcoming": false,
+              "show": "Agents of S.H.I.E.L.D.",
+              "universe": "earth-616"
+            },
+            {
+              "id": "runaways-season-3",
+              "title": "Runaways (Season 3)",
+              "type": "series",
+              "released": "2019",
+              "upcoming": false,
+              "show": "Runaways",
+              "universe": "earth-616"
+            },
+            {
+              "id": "helstrom",
+              "title": "Helstrom",
+              "type": "series",
+              "released": "2020",
+              "upcoming": false,
+              "show": "Helstrom",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 29,
+          "when": "2023",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "avengers-endgame",
+              "title": "Avengers: Endgame",
+              "type": "movie",
+              "released": "2019",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 30,
+          "when": "Outside time",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "loki-season-1",
+              "title": "Loki (Season 1)",
+              "type": "series",
+              "released": "2021",
+              "upcoming": false,
+              "show": "Loki",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 31,
+          "when": "2023",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "wandavision",
+              "title": "WandaVision",
+              "type": "series",
+              "released": "2021",
+              "upcoming": false,
+              "show": "WandaVision",
+              "universe": "earth-616"
+            },
+            {
+              "id": "the-falcon-and-the-winter-soldier",
+              "title": "The Falcon and the Winter Soldier",
+              "type": "series",
+              "released": "2021",
+              "upcoming": false,
+              "show": "The Falcon and the Winter Soldier",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 32,
+          "when": "2024",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "spider-man-far-from-home",
+              "title": "Spider-Man: Far From Home",
+              "type": "movie",
+              "released": "2019",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            },
+            {
+              "id": "shang-chi-and-the-legend-of-the-ten-rings",
+              "title": "Shang-Chi and the Legend of the Ten Rings",
+              "type": "movie",
+              "released": "2021",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            },
+            {
+              "id": "eternals",
+              "title": "Eternals",
+              "type": "movie",
+              "released": "2021",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 33,
+          "when": "Christmas 2024",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "hawkeye",
+              "title": "Hawkeye",
+              "type": "series",
+              "released": "2021",
+              "upcoming": false,
+              "show": "Hawkeye",
+              "universe": "earth-616"
+            },
+            {
+              "id": "spider-man-no-way-home",
+              "title": "Spider-Man: No Way Home",
+              "type": "movie",
+              "released": "2021",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 34,
+          "when": "2025",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "doctor-strange-in-the-multiverse-of-madness",
+              "title": "Doctor Strange in the Multiverse of Madness",
+              "type": "movie",
+              "released": "2022",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            },
+            {
+              "id": "moon-knight",
+              "title": "Moon Knight",
+              "type": "series",
+              "released": "2022",
+              "upcoming": false,
+              "show": "Moon Knight",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 35,
+          "when": "2025",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "black-panther-wakanda-forever",
+              "title": "Black Panther: Wakanda Forever",
+              "type": "movie",
+              "released": "2022",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            },
+            {
+              "id": "echo",
+              "title": "Echo",
+              "type": "series",
+              "released": "2024",
+              "upcoming": false,
+              "show": "Echo",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 36,
+          "when": "2025",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "she-hulk-attorney-at-law",
+              "title": "She-Hulk: Attorney at Law",
+              "type": "series",
+              "released": "2022",
+              "upcoming": false,
+              "show": "She-Hulk: Attorney at Law",
+              "universe": "earth-616"
+            },
+            {
+              "id": "ms-marvel",
+              "title": "Ms. Marvel",
+              "type": "series",
+              "released": "2022",
+              "upcoming": false,
+              "show": "Ms. Marvel",
+              "universe": "earth-616"
+            },
+            {
+              "id": "thor-love-and-thunder",
+              "title": "Thor: Love and Thunder",
+              "type": "movie",
+              "released": "2022",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 37,
+          "when": "2025",
+          "estimated": true,
+          "titles": [
+            {
+              "id": "werewolf-by-night",
+              "title": "Werewolf by Night",
+              "type": "special",
+              "released": "2022",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            },
+            {
+              "id": "ironheart",
+              "title": "Ironheart",
+              "type": "series",
+              "released": "2025",
+              "upcoming": false,
+              "show": "Ironheart",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 38,
+          "when": "Christmas 2025",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "the-guardians-of-the-galaxy-holiday-special",
+              "title": "The Guardians of the Galaxy Holiday Special",
+              "type": "special",
+              "released": "2022",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 39,
+          "when": "2026",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "ant-man-and-the-wasp-quantumania",
+              "title": "Ant-Man and the Wasp: Quantumania",
+              "type": "movie",
+              "released": "2023",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            },
+            {
+              "id": "guardians-of-the-galaxy-vol-3",
+              "title": "Guardians of the Galaxy Vol. 3",
+              "type": "movie",
+              "released": "2023",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 40,
+          "when": "2026",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "secret-invasion",
+              "title": "Secret Invasion",
+              "type": "series",
+              "released": "2023",
+              "upcoming": false,
+              "show": "Secret Invasion",
+              "universe": "earth-616"
+            },
+            {
+              "id": "the-marvels",
+              "title": "The Marvels",
+              "type": "movie",
+              "released": "2023",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 41,
+          "when": "Outside time",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "loki-season-2",
+              "title": "Loki (Season 2)",
+              "type": "series",
+              "released": "2023",
+              "upcoming": false,
+              "show": "Loki",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 42,
+          "when": "2026",
+          "estimated": true,
+          "titles": [
+            {
+              "id": "agatha-all-along",
+              "title": "Agatha All Along",
+              "type": "series",
+              "released": "2024",
+              "upcoming": false,
+              "show": "Agatha All Along",
+              "universe": "earth-616"
+            },
+            {
+              "id": "daredevil-born-again-season-1",
+              "title": "Daredevil: Born Again (Season 1)",
+              "type": "series",
+              "released": "2025",
+              "upcoming": false,
+              "show": "Daredevil: Born Again",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 43,
+          "when": "2027",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "captain-america-brave-new-world",
+              "title": "Captain America: Brave New World",
+              "type": "movie",
+              "released": "2025",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            },
+            {
+              "id": "thunderbolts",
+              "title": "Thunderbolts*",
+              "type": "movie",
+              "released": "2025",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 44,
+          "when": "2027",
+          "estimated": true,
+          "titles": [
+            {
+              "id": "wonder-man",
+              "title": "Wonder Man",
+              "type": "series",
+              "released": "2026",
+              "upcoming": false,
+              "show": "Wonder Man",
+              "universe": "earth-616"
+            },
+            {
+              "id": "daredevil-born-again-season-2",
+              "title": "Daredevil: Born Again (Season 2)",
+              "type": "series",
+              "released": "2026",
+              "upcoming": false,
+              "show": "Daredevil: Born Again",
+              "universe": "earth-616"
+            },
+            {
+              "id": "the-punisher-one-last-kill",
+              "title": "The Punisher: One Last Kill",
+              "type": "special",
+              "released": "2026",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 45,
+          "when": "2027",
+          "estimated": true,
+          "titles": [
+            {
+              "id": "visionquest",
+              "title": "VisionQuest",
+              "type": "series",
+              "released": "2026",
+              "upcoming": false,
+              "show": "VisionQuest",
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 46,
+          "when": "2027 – 2028",
+          "estimated": true,
+          "titles": [
+            {
+              "id": "spider-man-brand-new-day",
+              "title": "Spider-Man: Brand New Day",
+              "type": "movie",
+              "released": "2026",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        },
+        {
+          "order": 47,
+          "when": "Not known yet",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "avengers-doomsday",
+              "title": "Avengers: Doomsday",
+              "type": "movie",
+              "released": "Coming Dec 18, 2026",
+              "upcoming": true,
+              "show": null,
+              "universe": "earth-616"
+            }
+          ]
+        }
+      ],
+      "counts": {
+        "movies": 37,
+        "shows": 28,
+        "specials": 3,
+        "oneShots": 5,
+        "total": 73
+      }
+    },
+    {
+      "id": "earth-828",
+      "name": "Earth-828: The Fantastic Four's world",
+      "description": "A retro-future world. It has no Avengers.",
+      "timeline": [
+        {
+          "order": 1,
+          "when": "Retro 1960s style",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "the-fantastic-four-first-steps",
+              "title": "The Fantastic Four: First Steps",
+              "type": "movie",
+              "released": "2025",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-828"
+            }
+          ]
+        }
+      ],
+      "counts": {
+        "movies": 1,
+        "shows": 0,
+        "specials": 0,
+        "oneShots": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "earth-10005",
+      "name": "Earth-10005: Deadpool's world",
+      "description": "The old Fox X-Men world. Deadpool also visits the Void and the TVA.",
+      "timeline": [
+        {
+          "order": 1,
+          "when": "2024",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "deadpool-wolverine",
+              "title": "Deadpool & Wolverine",
+              "type": "movie",
+              "released": "2024",
+              "upcoming": false,
+              "show": null,
+              "universe": "earth-10005"
+            }
+          ]
+        }
+      ],
+      "counts": {
+        "movies": 1,
+        "shows": 0,
+        "specials": 0,
+        "oneShots": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "what-if",
+      "name": "The What If...? multiverse",
+      "description": "Each episode is a different world.",
+      "timeline": [
+        {
+          "order": 1,
+          "when": "Many times",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "what-if-seasons-1-3",
+              "title": "What If...? (Seasons 1–3)",
+              "type": "series",
+              "released": "2021–2024",
+              "upcoming": false,
+              "show": "What If...?",
+              "universe": "what-if"
+            }
+          ]
+        }
+      ],
+      "counts": {
+        "movies": 0,
+        "shows": 1,
+        "specials": 0,
+        "oneShots": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "zombie-world",
+      "name": "The Marvel Zombies world",
+      "description": "First seen in What If...? Season 1.",
+      "timeline": [
+        {
+          "order": 1,
+          "when": "Not stated",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "marvel-zombies",
+              "title": "Marvel Zombies",
+              "type": "series",
+              "released": "2025",
+              "upcoming": false,
+              "show": "Marvel Zombies",
+              "universe": "zombie-world"
+            }
+          ]
+        }
+      ],
+      "counts": {
+        "movies": 0,
+        "shows": 1,
+        "specials": 0,
+        "oneShots": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "earth-92131",
+      "name": "Earth-92131: The X-Men '97 world",
+      "description": "Carries on the 1990s X-Men cartoon.",
+      "timeline": [
+        {
+          "order": 1,
+          "when": "1990s style",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "x-men-97-seasons-1-2",
+              "title": "X-Men '97 (Seasons 1–2)",
+              "type": "series",
+              "released": "2024, 2026",
+              "upcoming": false,
+              "show": "X-Men '97",
+              "universe": "earth-92131"
+            }
+          ]
+        }
+      ],
+      "counts": {
+        "movies": 0,
+        "shows": 1,
+        "specials": 0,
+        "oneShots": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "yfns",
+      "name": "The Friendly Neighborhood Spider-Man world",
+      "description": "A cartoon world where Peter starts out a bit differently.",
+      "timeline": [
+        {
+          "order": 1,
+          "when": "Peter's first year of high school",
+          "estimated": false,
+          "titles": [
+            {
+              "id": "your-friendly-neighborhood-spider-man",
+              "title": "Your Friendly Neighborhood Spider-Man",
+              "type": "series",
+              "released": "2025",
+              "upcoming": false,
+              "show": "Your Friendly Neighborhood Spider-Man",
+              "universe": "yfns"
+            }
+          ]
+        }
+      ],
+      "counts": {
+        "movies": 0,
+        "shows": 1,
+        "specials": 0,
+        "oneShots": 0,
+        "total": 1
+      }
+    }
+  ],
+  "counts": {
+    "movies": 39,
+    "shows": 32,
+    "specials": 3,
+    "oneShots": 5,
+    "total": 79
+  }
+}
