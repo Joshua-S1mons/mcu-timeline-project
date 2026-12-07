@@ -1,14 +1,14 @@
 import data from './data/mcu-timeline.json'
 import type { Universe } from './types'
-import TitleCard from './components/TitleCard'
+import Timeline from './components/Timeline'
 
 const universes = data.universes as Universe[]
-const firstSlot = universes[0].timeline[0]
 
 export default function App() {
   return (
     <main className="p-8">
-      <TitleCard title={firstSlot.titles[0]} number={1} when={firstSlot.when} />
+      <h1 className="mb-4 text-center text-3xl font-bold">MCU Timeline</h1>
+      <Timeline universe={universes[0]} />
     </main>
   )
 }
